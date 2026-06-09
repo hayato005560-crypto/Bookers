@@ -1,7 +1,4 @@
 Rails.application.routes.draw do
-  get "books/top"
-  get "homes/top"
-  
   root to: "homes#top"
   resources :books
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html

@@ -8,3 +8,90 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+ .bookers-top {
+    margin: 20px 0 20px 20px;
+ }
+
+ .bookers-top-content {
+    margin: 0 0 20px 40px;
+ }
+
+ .bookers-start {
+    margin-left: 40px;
+ }
+
+ .bookers-start a {
+    color: gray;
+ }
+
+ .books-main {
+    margin: 30px;
+ }
+
+ table {
+    margin: 10px;
+ }
+
+ tr td {
+    padding: 5px 10px 5px 0;
+ }
+
+ tr td a {
+    color: black;
+ }
+ .new-box {
+    margin-bottom: 15px;
+ }
+
+ .books-form input[type="submit"] {
+    display: block;
+    margin-top: 10px;
+ }
+
+ .show-box {
+    margin: 40px 0 0 50px;
+ }
+
+ .show-box p {
+    margin-bottom: 40px;
+ }
+
+ .edit-back-link {
+    margin-left: 20px;
+ }
+
+ .edit-back-link a {
+    color: black;
+ }
+
+ .edit-box {
+    margin: 20px 0 0 30px;
+ }
+
+ .edit-box h1 {
+    margin-bottom: 5px;
+ }
+
+.edit-form input,
+.edit-form textarea {
+  margin-bottom: 10px;
+}
+
+.edit-form input[type="submit"] {
+    display: block;
+}
+
+.flash {
+   margin: 30px 0 0 40px;
+}
+
+.flash  {
+   color: rgb(88, 146, 0);
+}

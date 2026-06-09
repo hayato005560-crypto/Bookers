@@ -1,15 +1,19 @@
-<p>
-  <strong>Title</strong>
-  <%= @book.title %>
-<p>
+<div class = flash>
+  <%= flash[:notice] %>
+</div>
 
-<p>
-  <strong>Body</strong>
-  <%= @book.body %>
-</p>
+<div class = "show-box">
+  <p>
+    <strong>Title</strong>
+    <%= @book.title %>
+  <p>
 
+  <p>
+    <strong>Body</strong>
+    <%= @book.body %>
+  </p>
+</div>
 
-<div class = button>
-  <%= link_to "Edit", edit_book_path(@book.id) %>
-  <%= link_to "Back", books_path %>
+<div class = "edit-back-link">
+  <%= link_to "Edit", edit_book_path(@book.id) %>|<%= link_to "Back", books_path %>
 </div>
